@@ -131,8 +131,8 @@ const TEXTS = {
             ["done", "Dynamiska webbapplikationer"],
             ["done", "Agil systemutveckling"],
             ["done", "Affärsmannaskap"],
-            ["now", "Programmering med C# .NET"],
-            ["next", "Testdriven utveckling"],
+            ["done", "Programmering med C# .NET"],
+            ["now", "Testdriven utveckling"],
             ["next", "Windows applikationsutveckling"],
             ["next", "Molntjänster och publiceringsverktyg"]
           ] } ],
@@ -170,14 +170,14 @@ const TEXTS = {
         { p: "Halvar under huven: teamet, siffrorna, hur han är byggd och vad jag har lärt mig på vägen. Sidan växer i takt med honom." },
         { h3: "I siffror" },
         { stats: [
-          ["600+", "annonser genomgångna"],
-          ["63", "företag under bevakning"],
-          ["57", "utkast skrivna åt mig"],
-          ["15", "morgonrapporter"],
-          ["6", "AI-kollegor i teamet"],
+          ["500+", "annonser genomgångna"],
+          ["77", "företag under bevakning"],
+          ["108", "utkast skrivna åt mig"],
+          ["35", "morgonrapporter"],
+          ["7", "AI-kollegor i teamet"],
           ["0", "saker skickade i mitt namn"]
         ] },
-        { note: "Läget 26 oktober 2026, drygt två veckor efter start." },
+        { note: "Läget 30 november 2026, drygt sju veckor efter start." },
         { h3: "Möt teamet" },
         { crew: [
           ["Halvar", "Chefsassistent", "Tar emot allt jag ber om, avgör vem i teamet som ska göra jobbet och ser till att det blir gjort. Lugn, saklig och lite rolig. Kort hellre än långt."],
@@ -322,8 +322,8 @@ const TEXTS = {
             ["done", "Dynamic web applications"],
             ["done", "Agile development"],
             ["done", "Business acumen"],
-            ["now", "Programming with C# .NET"],
-            ["next", "Test-driven development"],
+            ["done", "Programming with C# .NET"],
+            ["now", "Test-driven development"],
             ["next", "Windows application development"],
             ["next", "Cloud services and deployment"]
           ] } ],
@@ -360,14 +360,14 @@ const TEXTS = {
         { p: "Halvar under the hood: the team, the numbers, how he's built and what I've learned along the way. This page grows as he does." },
         { h3: "In numbers" },
         { stats: [
-          ["600+", "job ads screened"],
-          ["63", "companies monitored"],
-          ["57", "drafts written for me"],
-          ["15", "morning reports"],
-          ["6", "AI colleagues on the team"],
+          ["500+", "job ads screened"],
+          ["77", "companies monitored"],
+          ["108", "drafts written for me"],
+          ["35", "morning reports"],
+          ["7", "AI colleagues on the team"],
           ["0", "things sent in my name"]
         ] },
-        { note: "As of 26 October 2026, just over two weeks after launch." },
+        { note: "As of 30 November 2026, just over seven weeks after launch." },
         { h3: "Meet the team" },
         { crew: [
           ["Halvar", "Chief assistant", "Takes whatever I ask for, decides who on the team should do it and makes sure it gets done. Calm, matter-of-fact and a little funny. Short rather than long."],

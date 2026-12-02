@@ -24,7 +24,7 @@ Sektioner och modaler: `docs/sitemap.md`. Projektplatshållare: `docs/projects.m
 - **För prompthistoriken.** Varje ny instruktion från Lina skrivs om till en välstrukturerad prompt i `docs/prompt-library.md`.
 
 ## Integritet
-- Råmaterial ligger i `../arkiv/` (flyttat dit 2026-10-10, regler i `../arkiv/README.md`). Det läses bara när Lina ber om det och kopieras aldrig in i repot.
+- Linas dokument (CV, certifikat, studier, GitHub-projekt) ligger i OneDrive; se `../gemensamt/dokumentkarta.md`. De läses när det behövs för sajten och kopieras aldrig in i repot. (Mappen `../arkiv/` togs bort 2026-10-30.)
 - Publicera **aldrig**: adress, födelsedatum, betygsdetaljer, anställningsavtal, löner, personlighets- eller logiktester.
 - Telefonnummer (+46) och gmail-adressen finns **bara** i den nedladdningsbara CV-PDF:en (`assets/cv/Lina-Samuelsson-CV-LIA-2027.pdf`), Linas eget beslut 2026-10-06. Inte i sidans text.
 - Inget från Linas mejl eller privata dokument publiceras. Ingen e-postadress visas på sidan; kontakt sker via formuläret.
