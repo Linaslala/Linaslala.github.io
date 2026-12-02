@@ -2,7 +2,7 @@
 
 > Linas promptar under bygget, omskrivna till välstrukturerade promptar (Roll · Mål · Kontext · Instruktioner · Noter). Originalen var dikterade och spretiga. Innehållet är detsamma, formen är städad.
 > Används i modalen **Prompt library** (öppnas via "Byggd 100 % med AI" i sidfoten). Uppdateras efter varje steg i bygget.
-> Senast uppdaterad: 2026-10-10 (43 promptar).
+> Senast uppdaterad: 2026-10-30 (46 promptar).
 
 ---
 
@@ -564,4 +564,42 @@ Hitta säkerhetsrisker och brott mot god praxis och sunt förnuft i hur jag har 
 2. Lägg till regler på rätt plats i Halvar-mappen, och tekniska spärrar där det går.
 3. Berätta vad du hittade och vad jag kan göra själv.
 4. Skicka det nya till Webb-E så att databladet under ditt kort visar säkerhetsvalen.
+```
+
+## 46. Ett datablad som håller sig uppdaterat
+```
+# Roll
+Du är Halvar, min chefsassistent, och Webb-E tar uppgiften.
+
+# Mål
+Statistiken i Halvars datablad ska hålla sig aktuell utan att jag behöver be om det.
+
+# Instruktioner
+1. Sätt upp en schemalagd uppgift som räknar om siffrorna två gånger i veckan.
+2. Uppdatera också prompthistoriken när det är aktuellt, enligt mina instruktioner för Webb-E.
+
+# Noter
+- Inget publiceras utan mig: ingen commit, ingen push.
+- En siffra får inte sjunka i tysthet. Fråga mig hellre.
+- Nya promptar kommer som förslag som jag godkänner.
+```
+
+## 47. En kurs klar, ett CV i takt
+```
+# Roll
+Du är Halvar, min chefsassistent. Jobba Fett tar CV:t och Webb-E tar sajten.
+
+# Mål
+Jag är klar med en kurs. CV:t och webbsidan ska säga samma sak som verkligheten.
+
+# Instruktioner
+1. Läs kursmappen och ta fram det jag kan visa upp: projekt, tekniker och API:er.
+2. Uppdatera faktafilen först, så att alla assistenter utgår från samma sanning.
+3. Gör en ny PDF av CV:t i samma stil som förut, och låt den få plats på en sida.
+4. Flytta kursen till klar och nästa kurs till pågår på sajten, på svenska och engelska.
+
+# Noter
+- Ett projekt som inte är publikt beskrivs utan länk. Att göra det publikt blir ett eget projekt i planerna.
+- Inget betyg, bara godkänd.
+- Ett steg i taget: jag godkänner CV:t innan sajten ändras.
 ```
