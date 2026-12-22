@@ -89,7 +89,7 @@ const TEXTS = {
     },
     sections: {
       about: { title: "Om mig", blocks: [
-        { p: "Jag studerar till systemutvecklare inom .NET på YH Akademin, med LIA under 2027." },
+        { p: "Jag studerar till systemutvecklare inom .NET på YH Akademin och söker jobb som junior .NET-utvecklare från januari 2028." },
         { p: "Innan dess arbetade jag i femton år med ekonomi, marknad och projektledning." },
         { timeline: [
           ["Före", "Ekonomi, marknad och projekt"],
@@ -106,16 +106,16 @@ const TEXTS = {
       cv: { title: "CV", blocks: [
         { timeline: [
           ["2026–2027", "Systemutvecklare .NET, YH Akademin"],
-          ["2021–2025", "Projektledare och säljstöd, Mediagruppen i Halmstad"],
+          ["2021–2025", "Projektledare, säljstöd och ekonomi, Mediagruppen i Halmstad"],
           ["2014–2021", "Ekonomi och redovisning: Hotell Tylösand, Stålrör, Diplomator"],
           ["2018–2019", "Masterkurser i kommunikation, Göteborgs universitet"],
           ["2008–2014", "Ekonomie kandidat, marknadsföring, Högskolan i Halmstad"]
         ] },
         { h3: "Teknik" },
-        { tags: ["C#", ".NET", "ASP.NET Core", "MVC", "Razor", "Web API", "EF Core", "ADO.NET", "SQL Server", "T-SQL", "LINQ", "OOP", "SOLID", "DI", "HTML", "CSS", "JavaScript", "Bootstrap", "SASS"] },
+        { tags: ["C#", ".NET", "ASP.NET Core", "MVC", "Razor", "Web API", "EF Core", "ADO.NET", "SQL Server", "T-SQL", "LINQ", "OOP", "SOLID", "DI", "TDD", "xUnit", "Moq", "HTML", "CSS", "JavaScript", "Bootstrap", "SASS"] },
         { h3: "Verktyg" },
         { tags: ["Visual Studio", "VS Code", "SSMS", "Git", "GitHub", "PowerShell", "Azure DevOps", "Azure", "Swagger", "Claude", "Fortnox", "Visma"] },
-        { download: "assets/cv/Lina-Samuelsson-CV-LIA-2027.pdf", label: "Ladda ner CV (PDF)" }
+        { download: "assets/cv/Lina-Samuelsson-CV-2027.pdf", label: "Ladda ner CV (PDF)" }
       ] },
       projects: { title: "Projekt", blocks: [
         { p: "Avslutade och kommande projekt." },
@@ -132,8 +132,8 @@ const TEXTS = {
             ["done", "Agil systemutveckling"],
             ["done", "Affärsmannaskap"],
             ["done", "Programmering med C# .NET"],
-            ["now", "Testdriven utveckling"],
-            ["next", "Windows applikationsutveckling"],
+            ["done", "Testdriven utveckling"],
+            ["now", "Windows applikationsutveckling"],
             ["next", "Molntjänster och publiceringsverktyg"]
           ] } ],
           [ { h3: "AI" }, { list: [
@@ -172,12 +172,12 @@ const TEXTS = {
         { stats: [
           ["500+", "annonser genomgångna"],
           ["77", "företag under bevakning"],
-          ["108", "utkast skrivna åt mig"],
-          ["35", "morgonrapporter"],
+          ["115", "utkast skrivna åt mig"],
+          ["40", "morgonrapporter"],
           ["7", "AI-kollegor i teamet"],
           ["0", "saker skickade i mitt namn"]
         ] },
-        { note: "Läget 30 november 2026, drygt sju veckor efter start." },
+        { note: "Läget 14 december 2026, drygt nio veckor efter start." },
         { h3: "Möt teamet" },
         { crew: [
           ["Halvar", "Chefsassistent", "Tar emot allt jag ber om, avgör vem i teamet som ska göra jobbet och ser till att det blir gjort. Lugn, saklig och lite rolig. Kort hellre än långt."],
@@ -234,7 +234,7 @@ const TEXTS = {
         { note: "[[Här visas böckerna från Bokhyllan API]]" }
       ] },
       contact: { title: "Kontakt", blocks: [
-        { p: "Söker LIA under 2027 och jobb efter examen. Skriv gärna!" },
+        { p: "Söker jobb som junior .NET-utvecklare från januari 2028. Skriv gärna!" },
         { form: true }
       ] },
       prompts: { title: "Workflow", blocks: [
@@ -280,7 +280,7 @@ const TEXTS = {
     },
     sections: {
       about: { title: "About", blocks: [
-        { p: "I'm studying .NET development at YH Akademin, with an internship during 2027." },
+        { p: "I'm studying .NET development at YH Akademin and looking for a job as a junior .NET developer from January 2028." },
         { p: "Before that I spent fifteen years in finance, marketing and project management." },
         { timeline: [
           ["Before", "Finance, marketing and projects"],
@@ -297,16 +297,16 @@ const TEXTS = {
       cv: { title: "CV", blocks: [
         { timeline: [
           ["2026–2027", ".NET Developer programme, YH Akademin"],
-          ["2021–2025", "Project manager and sales support, Mediagruppen i Halmstad"],
+          ["2021–2025", "Project manager, sales support and finance, Mediagruppen i Halmstad"],
           ["2014–2021", "Finance and accounting: Hotell Tylösand, Stålrör, Diplomator"],
           ["2018–2019", "Master's courses in communication, University of Gothenburg"],
           ["2008–2014", "BSc Business, Marketing, Halmstad University"]
         ] },
         { h3: "Tech" },
-        { tags: ["C#", ".NET", "ASP.NET Core", "MVC", "Razor", "Web API", "EF Core", "ADO.NET", "SQL Server", "T-SQL", "LINQ", "OOP", "SOLID", "DI", "HTML", "CSS", "JavaScript", "Bootstrap", "SASS"] },
+        { tags: ["C#", ".NET", "ASP.NET Core", "MVC", "Razor", "Web API", "EF Core", "ADO.NET", "SQL Server", "T-SQL", "LINQ", "OOP", "SOLID", "DI", "TDD", "xUnit", "Moq", "HTML", "CSS", "JavaScript", "Bootstrap", "SASS"] },
         { h3: "Tools" },
         { tags: ["Visual Studio", "VS Code", "SSMS", "Git", "GitHub", "PowerShell", "Azure DevOps", "Azure", "Swagger", "Claude", "Fortnox", "Visma"] },
-        { download: "assets/cv/Lina-Samuelsson-CV-LIA-2027.pdf", label: "Download CV (PDF, Swedish)" }
+        { download: "assets/cv/Lina-Samuelsson-CV-2027.pdf", label: "Download CV (PDF, Swedish)" }
       ] },
       projects: { title: "Projects", blocks: [
         { p: "Completed and upcoming projects." },
@@ -323,8 +323,8 @@ const TEXTS = {
             ["done", "Agile development"],
             ["done", "Business acumen"],
             ["done", "Programming with C# .NET"],
-            ["now", "Test-driven development"],
-            ["next", "Windows application development"],
+            ["done", "Test-driven development"],
+            ["now", "Windows application development"],
             ["next", "Cloud services and deployment"]
           ] } ],
           [ { h3: "AI" }, { list: [
@@ -362,12 +362,12 @@ const TEXTS = {
         { stats: [
           ["500+", "job ads screened"],
           ["77", "companies monitored"],
-          ["108", "drafts written for me"],
-          ["35", "morning reports"],
+          ["115", "drafts written for me"],
+          ["40", "morning reports"],
           ["7", "AI colleagues on the team"],
           ["0", "things sent in my name"]
         ] },
-        { note: "As of 30 November 2026, just over seven weeks after launch." },
+        { note: "As of 14 December 2026, just over nine weeks after launch." },
         { h3: "Meet the team" },
         { crew: [
           ["Halvar", "Chief assistant", "Takes whatever I ask for, decides who on the team should do it and makes sure it gets done. Calm, matter-of-fact and a little funny. Short rather than long."],
@@ -424,7 +424,7 @@ const TEXTS = {
         { note: "[[Books from Bokhyllan API appear here]]" }
       ] },
       contact: { title: "Contact", blocks: [
-        { p: "Looking for an internship in 2027 and a job after graduation. Say hello!" },
+        { p: "Looking for a job as a junior .NET developer from January 2028. Say hello!" },
         { form: true }
       ] },
       prompts: { title: "Workflow", blocks: [
